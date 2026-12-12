@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #cbeef3;
+  --color-brand: #d61f69;
+  --color-text: #000814;
+  --color-muted: #4a4458;
+  --color-pink: #f26a8d;
+  --color-span: #ffe3ee;
+  --color-sub: #dd2d4a;
+  --color-card: #e0fbfc;
+  --color-purple: #e4d9ff;
+  --color-lavender: #eadcf0;
+  --color-dark-purple: #5a189a;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-bg);
+    color: var(--color-text);
+  }
+}
